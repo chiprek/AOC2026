@@ -57,7 +57,7 @@ main :: proc() {
 		if a.count != b.count {
 			return a.count > b.count
 		}
-		return a.key <  b.key
+		return a.key < b.key
 	})
 
 	for e in entries {
