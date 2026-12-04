@@ -49,8 +49,6 @@ main :: proc() {
 		}
 	}
 
-	fmt.printfln("counts: %d",counts)
-
 	order := [?]PathColor{.Red, .Violet, .Blue, .Green, .Yellow, .Orange}
 
 	current = PathColor.Red
